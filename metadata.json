@@ -1,0 +1,6 @@
+{
+  "name": "SmartFarm",
+  "description": "Professional smart agriculture and precision irrigation management platform for multi-farm monitoring, deterministic automated irrigation, ESP32 controller management, live weather, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

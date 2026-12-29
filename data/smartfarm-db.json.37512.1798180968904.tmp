@@ -1,0 +1,182 @@
+{
+  "users": [
+    {
+      "id": "usr_9d729ad3bc5b509b",
+      "email": "ayushavatirak@gmail.com",
+      "name": "Ayush Awatirak",
+      "organization": "ayushfarm",
+      "role": "owner",
+      "isDemo": false,
+      "createdAt": "2026-12-22T18:31:00.293Z",
+      "preferences": {
+        "units": "metric",
+        "alertLowMoisture": true,
+        "alertTankLow": true,
+        "alertDeviceOffline": true,
+        "alertIrrigationEvents": true,
+        "demoModeEnabled": false
+      },
+      "passwordHash": "e4b88334799982d96eaefab610aa94313166d11befb82cc8179312d2e87ca0a3e813a5220fa64e04f710e11d645a1996daa069575754cdfd52c0f1634dbb7892",
+      "passwordSalt": "b6585ab2b0b4497dd69c5679c3bf3a62"
+    },
+    {
+      "id": "usr_live_smartfarm",
+      "email": "live@smartfarm.ag",
+      "name": "Live Operator",
+      "organization": "API Live Telemetry",
+      "role": "owner",
+      "isDemo": false,
+      "createdAt": "2026-12-25T06:28:26.945Z",
+      "preferences": {
+        "units": "metric",
+        "alertLowMoisture": true,
+        "alertTankLow": true,
+        "alertDeviceOffline": true,
+        "alertIrrigationEvents": true,
+        "demoModeEnabled": false
+      },
+      "passwordHash": "ca2943de2e2a452268b085a04d33d1724be8774fc7d48c703c727ddaae88e06ea6f7fe16fbdccf4ed6de93c4d74e3935630178d5284d7dfb46c7a07d47efb600",
+      "passwordSalt": "f39703ffe9fb5f7176584fd9a5119e19"
+    }
+  ],
+  "farms": [
+    {
+      "id": "farm_b18b8da141bf807b",
+      "userId": "usr_9d729ad3bc5b509b",
+      "name": "Farm",
+      "locationName": "akola",
+      "lat": 36.7468,
+      "lng": -119.7726,
+      "areaHectares": 2,
+      "cropType": "Wine Grapes",
+      "soilType": "Sandy Loam",
+      "createdAt": "2026-12-25T06:29:40.377Z",
+      "zones": [
+        {
+          "id": "zone_3b4c2927aa58c56d",
+          "farmId": "farm_b18b8da141bf807b",
+          "name": "Block A — Primary Drip",
+          "plotCode": "FA-Z1",
+          "areaHectares": 2,
+          "cropType": "Wine Grapes",
+          "soilType": "Sandy Loam",
+          "moistureMin": 32,
+          "moistureMax": 58,
+          "valveStatus": "closed",
+          "lat": 36.748,
+          "lng": -119.7714,
+          "radiusMeters": 200
+        }
+      ]
+    }
+  ],
+  "devices": [
+    {
+      "id": "dev_7806b5cab1d67de1",
+      "userId": "usr_9d729ad3bc5b509b",
+      "deviceUid": "3867D7BD2A58",
+      "name": "ayush",
+      "farmId": "farm_b18b8da141bf807b",
+      "zoneIds": [
+        "zone_3b4c2927aa58c56d"
+      ],
+      "firmwareVersion": "2.4.1-esp32",
+      "online": true,
+      "lastSeen": "2026-12-25T06:42:48.903Z",
+      "lat": 36.7468,
+      "lng": -119.7726,
+      "rssi": -57,
+      "batteryVoltage": 12.4,
+      "pumpStatus": "idle",
+      "relayStates": {
+        "zone_3b4c2927aa58c56d": false
+      },
+      "dryRunProtected": true,
+      "maxRuntimeMinutes": 90,
+      "minTankLevelPct": 15,
+      "sensorHealth": "ok",
+      "emergencyStopped": false,
+      "source": "hardware",
+      "latestReading": {
+        "id": "rd_7e693e84136dc6c7",
+        "userId": "usr_9d729ad3bc5b509b",
+        "deviceId": "dev_7806b5cab1d67de1",
+        "farmId": "farm_b18b8da141bf807b",
+        "zoneId": "zone_replace_me",
+        "soilMoisture": 0,
+        "temperature": 27.5,
+        "humidity": 58,
+        "waterTankLevel": 80,
+        "rainfallMm": 0,
+        "flowRateLpm": 0,
+        "pumpRunning": false,
+        "timestamp": "2026-12-25T06:42:48.903Z",
+        "source": "hardware"
+      },
+      "deviceTokenHash": "531b7ef7442df7584553fa5c2beb00ec86db04ce48e17496b814fb5b68f0b3ab"
+    }
+  ],
+  "programs": [],
+  "readings": [
+    {
+      "id": "rd_d5ba9c8804d3c101",
+      "userId": "usr_9d729ad3bc5b509b",
+      "deviceId": "dev_7806b5cab1d67de1",
+      "farmId": "farm_b18b8da141bf807b",
+      "zoneId": "zone_replace_me",
+      "soilMoisture": 0,
+      "temperature": 27.5,
+      "humidity": 58,
+      "waterTankLevel": 80,
+      "rainfallMm": 0,
+      "flowRateLpm": 0,
+      "pumpRunning": false,
+      "timestamp": "2026-12-25T06:42:39.887Z",
+      "source": "hardware"
+    },
+    {
+      "id": "rd_7e693e84136dc6c7",
+      "userId": "usr_9d729ad3bc5b509b",
+      "deviceId": "dev_7806b5cab1d67de1",
+      "farmId": "farm_b18b8da141bf807b",
+      "zoneId": "zone_replace_me",
+      "soilMoisture": 0,
+      "temperature": 27.5,
+      "humidity": 58,
+      "waterTankLevel": 80,
+      "rainfallMm": 0,
+      "flowRateLpm": 0,
+      "pumpRunning": false,
+      "timestamp": "2026-12-25T06:42:48.903Z",
+      "source": "hardware"
+    }
+  ],
+  "history": [],
+  "notifications": [
+    {
+      "id": "notif_f8fd6cb87187f59b",
+      "userId": "usr_9d729ad3bc5b509b",
+      "type": "low_moisture",
+      "severity": "warning",
+      "title": "Low Soil Moisture — zone_replace_me",
+      "message": "Moisture dropped to 0% (below 32%), but automatic irrigation is disabled.",
+      "farmId": "farm_b18b8da141bf807b",
+      "deviceId": "dev_7806b5cab1d67de1",
+      "read": false,
+      "createdAt": "2026-12-25T06:42:48.904Z"
+    },
+    {
+      "id": "notif_997bc9e55bf4f267",
+      "userId": "usr_9d729ad3bc5b509b",
+      "type": "low_moisture",
+      "severity": "warning",
+      "title": "Low Soil Moisture — zone_replace_me",
+      "message": "Moisture dropped to 0% (below 32%), but automatic irrigation is disabled.",
+      "farmId": "farm_b18b8da141bf807b",
+      "deviceId": "dev_7806b5cab1d67de1",
+      "read": false,
+      "createdAt": "2026-12-25T06:42:39.888Z"
+    }
+  ],
+  "commands": []
+}
